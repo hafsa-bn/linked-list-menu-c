@@ -36,3 +36,4 @@ The program provides the following operations:
 ### Compile:
 ```bash
 gcc linkedlist.c -o linkedlist
+./linkedlist
